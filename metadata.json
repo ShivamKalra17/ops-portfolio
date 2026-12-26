@@ -1,0 +1,6 @@
+{
+  "name": "OPS//PORTFOLIO",
+  "description": "Cloud Infrastructure Command Center and DevOps Engineer portfolio with modular architecture, illustrative system telemetry, and OpsCopilot assistant interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
